@@ -1,0 +1,202 @@
+{
+  "users": [
+    {
+      "id": "8e44",
+      "username": "akmal",
+      "email": "ak@gmail.com",
+      "password": "akmal12",
+      "display_name": "akmal",
+      "created_at": "2025-11-30T14:54:07.064Z",
+      "preferences": {
+        "theme": "dark",
+        "volume": 80
+      },
+      "recently_played": []
+    },
+    {
+      "id": "acca",
+      "username": "Akmal",
+      "email": "akmal@example.com",
+      "password": "demo123",
+      "display_name": "Akmal",
+      "created_at": "2025-12-02T06:43:16.632Z",
+      "preferences": {
+        "theme": "dark",
+        "volume": 80
+      },
+      "recently_played": [
+        "1",
+        "5"
+      ]
+    }
+  ],
+  "artists": [
+    {
+      "id": "1",
+      "name": "Lady Gaga",
+      "bio": "American singer, songwriter and actress known for pop anthems",
+      "genres": [
+        "Pop",
+        "Dance-Pop"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Kendrick Lamar",
+      "bio": "American rapper , one of the most influential artists in hip-hop",
+      "genres": [
+        "Hip-Hop",
+        "Rap"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Sade",
+      "bio": "British-Nigerian singer known for smooth jazz and soul music",
+      "genres": [
+        "R&B",
+        "Soul"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "The Stranglers",
+      "bio": "British rock band known for punk and new wave music",
+      "genres": [
+        "Rock",
+        "New Wave"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Txmy",
+      "bio": "Emerging electronic music producer and DJ",
+      "genres": [
+        "Dance-Pop",
+        "Soul"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "id": "1",
+      "title": "Judas",
+      "artist_id": 1,
+      "duration": 350,
+      "genre": "Pop",
+      "audio_url": "/audio/judas.mp3",
+      "play_count": 1250
+    },
+    {
+      "id": "2",
+      "title": "All the stars",
+      "artist_id": 2,
+      "duration": 235,
+      "genre": "Hip-Hop",
+      "audio_url": "/audio/All the Stars.mp3",
+      "play_count": 980
+    },
+    {
+      "id": "3",
+      "title": "Smooth Operator",
+      "artist_id": 3,
+      "duration": 254,
+      "genre": "R&B",
+      "audio_url": "/audio/Smooth Operator.mp3",
+      "play_count": 1350
+    },
+    {
+      "id": "4",
+      "title": "Golden Brown",
+      "artist_id": 4,
+      "duration": 208,
+      "genre": "Rock",
+      "audio_url": "/audio/golden_brown.mp3",
+      "play_count": 2450
+    },
+    {
+      "id": "5",
+      "title": "Ethereal",
+      "artist_id": 5,
+      "duration": 280,
+      "genre": "Soul",
+      "audio_url": "/audio/ethereal.mp3",
+      "play_count": 1750
+    }
+  ],
+  "playlists": [
+    {
+      "id": "dd76",
+      "name": "My Playlist #1",
+      "description": "Created on 06/12/2025",
+      "song_ids": [
+        "4",
+        "1"
+      ],
+      "is_public": false,
+      "user_id": "acca",
+      "created_at": "2025-12-06T04:08:51.492Z",
+      "updated_at": "2025-12-06T04:08:51.492Z"
+    },
+    {
+      "id": "b165",
+      "name": "My Playlist #2",
+      "description": "Created on 07/12/2025",
+      "song_ids": [],
+      "is_public": false,
+      "user_id": "acca",
+      "created_at": "2025-12-07T06:39:40.439Z",
+      "updated_at": "2025-12-07T06:39:40.439Z"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "name": "Pop",
+      "description": "Popular music with catchy melodies and broad appeal",
+      "color": "#e91e63"
+    },
+    {
+      "id": "2",
+      "name": "Hip-Hop",
+      "description": "Rhythmic music featuring rap vocals and strong beats",
+      "color": "#9c27b0"
+    },
+    {
+      "id": "3",
+      "name": "R&B",
+      "description": "Rhythm and blues with soulful vocals and smooth grooves",
+      "color": "#ff9800"
+    },
+    {
+      "id": "4",
+      "name": "Rock",
+      "description": "Guitar-driven music with strong rhythms and energy",
+      "color": "#f44336"
+    },
+    {
+      "id": "5",
+      "name": "Dance-Pop",
+      "description": "Upbeat pop music designed for dancing",
+      "color": "#2196f3"
+    },
+    {
+      "id": "6",
+      "name": "Soul",
+      "description": "Emotionally expressive music with roots in gospel and blues",
+      "color": "#4caf50"
+    },
+    {
+      "id": "7",
+      "name": "New Wave",
+      "description": "Post-punk movement with synthesizer-based sounds",
+      "color": "#00bcd4"
+    },
+    {
+      "id": "8",
+      "name": "Rap",
+      "description": "Vocal delivery featuring rhyme and wordplay over beats",
+      "color": "#795548"
+    }
+  ]
+}
